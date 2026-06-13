@@ -3,10 +3,11 @@ signal on end-of-day equity data. The idea: in the absence of news, stocks tend 
 oscillate within a range; when price breaks out of that range, the move tends to
 continue. The notebook codes that hypothesis as a long/short signal and then tests
 whether its returns are actually meaningful or just noise. The dataset is
-end-of-day data from Quotemedia.
+end-of-day data from Quotemedia.  
 
-> Built as **Project 2 of the Udacity *AI for Trading* Nanodegree**.  
-> **Used:** python · pandas · numpy · scipy (`scipy.stats`) · plotly  
+> Conclusion: I learned the alpha research workflow, form a hypothesis first, build
+> the signal, then statistically stress-test it for robustness, and recognize when
+> an apparent edge is just a few outliers.  
 
 ## What it does
 
@@ -45,5 +46,7 @@ Open the notebook for the full walkthrough, code, and interactive Plotly charts:
 pip install -r requirements.txt
 jupyter notebook breakout_strategy.ipynb
 ```
+
+> **Used:** python · pandas · numpy · scipy (`scipy.stats`) · plotly
 
 See [`breakout_strategy.ipynb`](breakout_strategy.ipynb) for the complete analysis.
